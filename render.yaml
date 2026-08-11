@@ -1,10 +1,10 @@
 services:
-  # Option 1: Unified Single Full-Stack Web Service (Spring Boot + React Bundled)
+  # Single Full-Stack Unified Web Service (Spring Boot + React Bundled)
   - type: web
     name: ai-mock-interview-fullstack
     env: docker
-    dockerContext: ./backend
-    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
     region: singapore
     plan: free
     healthCheckPath: /api/auth/register
